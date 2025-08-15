@@ -44,11 +44,10 @@ if "predicted_yield" not in st.session_state:
 if "llm_explanation" not in st.session_state:
     st.session_state.llm_explanation = None
     
-model_path = os.path.join(os.path.dirname(__file__), "crop_yield.pkl")
-with open(model_path, "rb") as f:
-    model = pickle.load(f)
+with open('crop_yield.pkl', 'rb') as f:
+    pipeline = pickle.load(f)
     
-df = pd.read_csv('D:\\My Projects\\Agriculture Yield Advisor\\new_df.csv')
+df = pd.read_csv('new_df.csv')
 crop_list = sorted(df['Crop'].dropna().unique())
 state_list = sorted(df['State'].dropna().unique())
 season_list = sorted(df['Season'].dropna().unique())
