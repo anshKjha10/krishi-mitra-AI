@@ -5,7 +5,7 @@ AI-powered agricultural assistant that helps farmers with **crop yield predictio
 ---
 
 ## 🚀 Features
-- 📊 **Crop Yield Prediction** — Predicts crop yield using **RandomForest Classifier** trained on historical agricultural data (rainfall, fertilizer, pesticide, crop, area, and season).
+- 📊 **Crop Yield Prediction** — Predicts crop yield using **RandomForest Regressor** trained on historical agricultural data (rainfall, fertilizer, pesticide, crop, area, and season).
 - 🤖 **AI Chatbot** — Provides farming advice, explains predictions, and answers farmer queries in natural language.
 - 🔍 **HuggingFace Integration** — Uses pre-trained embeddings for better recommendations.
 - ⚡ **Groq LLM** — Ultra-fast inference with Groq’s high-speed LLMs.
@@ -17,7 +17,7 @@ AI-powered agricultural assistant that helps farmers with **crop yield predictio
 - **Frontend & UI**: Streamlit  
 - **AI Framework**: LangChain  
 - **LLM Backend**: Groq API (Gemma2-9b-it)  
-- **ML Model**: RandomForestClassifier (scikit-learn)  
+- **ML Model**: RandomForestRegressor (scikit-learn)  
 - **Embeddings**: HuggingFace  
 - **Data Handling & Visualization**: Pandas, NumPy, Seaborn  
 
